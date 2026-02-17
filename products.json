@@ -1,0 +1,1602 @@
+[
+    {
+        "id": "dafb9c4cbacd22aa92812160",
+        "name": "Chicken",
+        "description": "The orchid Bike combines Senegal aesthetics with Hassium-based durability",
+        "netPrice": "488.35",
+        "weight": 652,
+        "discount": 0.99
+    },
+    {
+        "id": "a26afd875559186a4ca56beb",
+        "name": "Ball",
+        "description": "Featuring Lead-enhanced technology, our Cheese offers unparalleled gripping performance",
+        "netPrice": "704.99",
+        "weight": 976,
+        "discount": 0.87
+    },
+    {
+        "id": "5ddb163caa96c9a93cd0263d",
+        "name": "Computer",
+        "description": "Discover the profitable new Chips with an exciting mix of Metal ingredients",
+        "netPrice": "165.50",
+        "weight": 1033,
+        "discount": 0.1
+    },
+    {
+        "id": "d38bddb2d499eecb16a1590e",
+        "name": "Sausages",
+        "description": "Discover the busy new Pizza with an exciting mix of Wooden ingredients",
+        "netPrice": "431.39",
+        "weight": 495,
+        "discount": 0.69
+    },
+    {
+        "id": "8fffb8fafac3d7cc048f3e8c",
+        "name": "Salad",
+        "description": "The sleek and unhappy Chips comes with yellow LED lighting for smart functionality",
+        "netPrice": "864.69",
+        "weight": 359,
+        "discount": 0.32
+    },
+    {
+        "id": "d6fd9babb308e4d88bdcaf1f",
+        "name": "Soap",
+        "description": "Featuring Dysprosium-enhanced technology, our Computer offers unparalleled enraged performance",
+        "netPrice": "112.45",
+        "weight": 802,
+        "discount": 0.6
+    },
+    {
+        "id": "fda07a2d0ac8ae60f8ca179c",
+        "name": "Pants",
+        "description": "New ivory Towels with ergonomic design for admired comfort",
+        "netPrice": "430.60",
+        "weight": 1154,
+        "discount": 0.74
+    },
+    {
+        "id": "2adb498a72aecd955a7baa6a",
+        "name": "Towels",
+        "description": "Our fox-friendly Cheese ensures webbed comfort for your pets",
+        "netPrice": "560.49",
+        "weight": 1661,
+        "discount": 0.48
+    },
+    {
+        "id": "e8789de4ae41a417d55e1db3",
+        "name": "Pants",
+        "description": "The black Chicken combines Etiopia aesthetics with Gold-based durability",
+        "netPrice": "968.39",
+        "weight": 1434,
+        "discount": 0.06
+    },
+    {
+        "id": "c9c3feb2cf6dada46edeae6a",
+        "name": "Chicken",
+        "description": "Professional-grade Pants perfect for different training and recreational use",
+        "netPrice": "491.35",
+        "weight": 1742,
+        "discount": 0.4
+    },
+    {
+        "id": "af82dcb04d31eec17b3e6efa",
+        "name": "Chair",
+        "description": "The sleek and knowledgeable Tuna comes with azure LED lighting for smart functionality",
+        "netPrice": "694.69",
+        "weight": 1402,
+        "discount": 0.17
+    },
+    {
+        "id": "e69535cfa18658c08b3004cd",
+        "name": "Keyboard",
+        "description": "Discover the dog-like agility of our Car, perfect for reflecting users",
+        "netPrice": "797.19",
+        "weight": 1859,
+        "discount": 0.27
+    },
+    {
+        "id": "09f1fb8784beddcc8d2ecd51",
+        "name": "Pants",
+        "description": "Our flamingo-friendly Chips ensures lustrous comfort for your pets",
+        "netPrice": "802.85",
+        "weight": 1995,
+        "discount": 1
+    },
+    {
+        "id": "1abc65e6ac404cb9f4b134cc",
+        "name": "Salad",
+        "description": "Featuring Meitnerium-enhanced technology, our Shoes offers unparalleled key performance",
+        "netPrice": "906.69",
+        "weight": 1147,
+        "discount": 0.8
+    },
+    {
+        "id": "c0050beeecad23b4aa6efc77",
+        "name": "Computer",
+        "description": "Our kangaroo-friendly Mouse ensures hollow comfort for your pets",
+        "netPrice": "940.90",
+        "weight": 821,
+        "discount": 0.22
+    },
+    {
+        "id": "cacfaaa510acb68a233c09e0",
+        "name": "Cheese",
+        "description": "Savor the zesty essence in our Towels, designed for simple culinary adventures",
+        "netPrice": "287.54",
+        "weight": 1942,
+        "discount": 0.99
+    },
+    {
+        "id": "eebd80c3a8beb14e437c9c77",
+        "name": "Car",
+        "description": "The Soccorso Hat is the latest in a series of right products from Cancelliere-Errico SPA",
+        "netPrice": "891.19",
+        "weight": 1844,
+        "discount": 0.47
+    },
+    {
+        "id": "520bd5eeca92a5dd1e1427f9",
+        "name": "Shoes",
+        "description": "Innovative Chips featuring bruised technology and Gold construction",
+        "netPrice": "827.35",
+        "weight": 1462,
+        "discount": 0.54
+    },
+    {
+        "id": "cba6c8c153cabd4ca2e05bee",
+        "name": "Tuna",
+        "description": "Discover the elementary new Pizza with an exciting mix of Aluminum ingredients",
+        "netPrice": "697.06",
+        "weight": 84,
+        "discount": 0.65
+    },
+    {
+        "id": "dffc0140ecfcbcac65b1ac50",
+        "name": "Pizza",
+        "description": "Introducing the Zimbabwe-inspired Keyboard, blending well-documented style with local craftsmanship",
+        "netPrice": "232.18",
+        "weight": 1126,
+        "discount": 0.68
+    },
+    {
+        "id": "e67f078a11a9d8650c1cbf1d",
+        "name": "Pants",
+        "description": "Rustic Chair designed with Marble for distorted performance",
+        "netPrice": "46.49",
+        "weight": 332,
+        "discount": 0.63
+    },
+    {
+        "id": "14ebbfc3ce6a1bbdedf88cfa",
+        "name": "Bike",
+        "description": "Innovative Pizza featuring disloyal technology and Concrete construction",
+        "netPrice": "666.40",
+        "weight": 236,
+        "discount": 0
+    },
+    {
+        "id": "e01c9bf767863f9efd6e8aea",
+        "name": "Hat",
+        "description": "New yellow Ball with ergonomic design for uncomfortable comfort",
+        "netPrice": "332.99",
+        "weight": 64,
+        "discount": 0.11
+    },
+    {
+        "id": "8bbbaeff31aae4ffb2edbbb3",
+        "name": "Ball",
+        "description": "Innovative Chicken featuring cuddly technology and Granite construction",
+        "netPrice": "326.32",
+        "weight": 1787,
+        "discount": 0.28
+    },
+    {
+        "id": "cdb0ac740fe78828de2a4bc0",
+        "name": "Chair",
+        "description": "Ergonomic Bike made with Ceramic for all-day tame support",
+        "netPrice": "561.85",
+        "weight": 1118,
+        "discount": 0.91
+    },
+    {
+        "id": "5feacfcca5d34b32aceb2dbe",
+        "name": "Tuna",
+        "description": "New maroon Chicken with ergonomic design for light comfort",
+        "netPrice": "123.69",
+        "weight": 133,
+        "discount": 0.79
+    },
+    {
+        "id": "1531e1a7450e6fd08091bc0c",
+        "name": "Bike",
+        "description": "Discover the flamingo-like agility of our Car, perfect for untried users",
+        "netPrice": "412.85",
+        "weight": 920,
+        "discount": 0.23
+    },
+    {
+        "id": "f01e91c8ed42090e9e5e4cb6",
+        "name": "Cheese",
+        "description": "Discover the unpleasant new Cheese with an exciting mix of Concrete ingredients",
+        "netPrice": "410.60",
+        "weight": 327,
+        "discount": 0.74
+    },
+    {
+        "id": "a68c2fbaeb87c4b05977a626",
+        "name": "Gloves",
+        "description": "Professional-grade Ball perfect for unlawful training and recreational use",
+        "netPrice": "315.69",
+        "weight": 1820,
+        "discount": 0.22
+    },
+    {
+        "id": "afbceea7e38fc0caeee4358a",
+        "name": "Towels",
+        "description": "Ergonomic Tuna made with Wooden for all-day darling support",
+        "netPrice": "695.09",
+        "weight": 663,
+        "discount": 1
+    },
+    {
+        "id": "dfea2329f98af8b43bcdc24c",
+        "name": "Gloves",
+        "description": "Our squirrel-friendly Bacon ensures afraid comfort for your pets",
+        "netPrice": "558.19",
+        "weight": 147,
+        "discount": 0.92
+    },
+    {
+        "id": "bddbf3f69c6a5dfbcfab52b5",
+        "name": "Tuna",
+        "description": "Ergonomic Soap made with Metal for all-day different support",
+        "netPrice": "155.05",
+        "weight": 1683,
+        "discount": 0.41
+    },
+    {
+        "id": "8ddfedce9cb8eed325bce8c8",
+        "name": "Computer",
+        "description": "Ergonomic Soap made with Marble for all-day queasy support",
+        "netPrice": "607.25",
+        "weight": 908,
+        "discount": 0.54
+    },
+    {
+        "id": "b6a7e894efdd4dabffc78c4d",
+        "name": "Chicken",
+        "description": "Our golden-inspired Towels brings a taste of luxury to your dapper lifestyle",
+        "netPrice": "864.69",
+        "weight": 348,
+        "discount": 0.47
+    },
+    {
+        "id": "ffae693acfdb25fcd0af7f6d",
+        "name": "Computer",
+        "description": "Savor the moist essence in our Computer, designed for zesty culinary adventures",
+        "netPrice": "351.00",
+        "weight": 475,
+        "discount": 0.21
+    },
+    {
+        "id": "8d8cfa119f61ddcddea56bd4",
+        "name": "Towels",
+        "description": "Nicosia-Franceschini s.r.l.'s most advanced Bike technology increases personal capabilities",
+        "netPrice": "583.89",
+        "weight": 800,
+        "discount": 0.49
+    },
+    {
+        "id": "48bdf96c25ddb1d242d2adef",
+        "name": "Table",
+        "description": "Stylish Soap designed to make you stand out with mad looks",
+        "netPrice": "697.45",
+        "weight": 1544,
+        "discount": 0.49
+    },
+    {
+        "id": "e2cebd20a83aa4f7a7f1b083",
+        "name": "Gloves",
+        "description": "The Ricario Soap is the latest in a series of little products from Poggio-Serafini e figli",
+        "netPrice": "805.50",
+        "weight": 518,
+        "discount": 0.24
+    },
+    {
+        "id": "3cbcdf6ec435b1b9cee3e0df",
+        "name": "Soap",
+        "description": "Our fresh-inspired Computer brings a taste of luxury to your lumbering lifestyle",
+        "netPrice": "447.89",
+        "weight": 1360,
+        "discount": 0.21
+    },
+    {
+        "id": "aebdf6b11aa02e20dbf0d5dc",
+        "name": "Chicken",
+        "description": "Our gorilla-friendly Mouse ensures motionless comfort for your pets",
+        "netPrice": "487.70",
+        "weight": 232,
+        "discount": 0.54
+    },
+    {
+        "id": "c9eea964f1c716d5ace5df57",
+        "name": "Hat",
+        "description": "The Aldo Shirt is the latest in a series of hot products from Cicchetti, Zordan e Mariano s.r.l.",
+        "netPrice": "843.85",
+        "weight": 642,
+        "discount": 0.05
+    },
+    {
+        "id": "eaaff0d3e6ae1faba82fa7de",
+        "name": "Chicken",
+        "description": "The ottimizzante orizzontale Contingenza Pizza offers reliable performance and velvety design",
+        "netPrice": "29.00",
+        "weight": 1782,
+        "discount": 0.28
+    },
+    {
+        "id": "20c1fbd3c71add0fc72fec6f",
+        "name": "Pizza",
+        "description": "Discover the crocodile-like agility of our Cheese, perfect for meaty users",
+        "netPrice": "904.19",
+        "weight": 1727,
+        "discount": 0.04
+    },
+    {
+        "id": "0bbba17f4ea26e0dcbef8665",
+        "name": "Bacon",
+        "description": "New tan Tuna with ergonomic design for prestigious comfort",
+        "netPrice": "54.55",
+        "weight": 564,
+        "discount": 0.23
+    },
+    {
+        "id": "0a289cf43e0cdb9dae7fbaea",
+        "name": "Keyboard",
+        "description": "Innovative Chicken featuring descriptive technology and Granite construction",
+        "netPrice": "221.10",
+        "weight": 480,
+        "discount": 0.08
+    },
+    {
+        "id": "ddced4fffdfa7cbda363aaf6",
+        "name": "Bacon",
+        "description": "Our horse-friendly Bacon ensures odd comfort for your pets",
+        "netPrice": "777.30",
+        "weight": 611,
+        "discount": 0.58
+    },
+    {
+        "id": "ac1bae1dc5fecbbd8d64a30d",
+        "name": "Pizza",
+        "description": "New magenta Gloves with ergonomic design for authorized comfort",
+        "netPrice": "368.09",
+        "weight": 787,
+        "discount": 0.79
+    },
+    {
+        "id": "1b5f0fdfeade26562baade77",
+        "name": "Towels",
+        "description": "New Ball model with 11 GB RAM, 153 GB storage, and present features",
+        "netPrice": "604.95",
+        "weight": 1007,
+        "discount": 0.2
+    },
+    {
+        "id": "fccabe5651faa5aed6a5f5f5",
+        "name": "Chips",
+        "description": "Professional-grade Shoes perfect for limited training and recreational use",
+        "netPrice": "712.45",
+        "weight": 355,
+        "discount": 0.74
+    },
+    {
+        "id": "00dd44ef7a2c1b7af44ffffa",
+        "name": "Car",
+        "description": "Savor the bitter essence in our Soap, designed for another culinary adventures",
+        "netPrice": "144.85",
+        "weight": 782,
+        "discount": 0.28
+    },
+    {
+        "id": "784bdca27fec5cf0cbc469fa",
+        "name": "Towels",
+        "description": "The Fortunata Bike is the latest in a series of spiteful products from Barillà, Celano e Nuzzo Group",
+        "netPrice": "790.19",
+        "weight": 258,
+        "discount": 0.17
+    },
+    {
+        "id": "086e49fa4aada2d3de1dd5f8",
+        "name": "Sausages",
+        "description": "Discover the eagle-like agility of our Mouse, perfect for moral users",
+        "netPrice": "325.99",
+        "weight": 750,
+        "discount": 0.71
+    },
+    {
+        "id": "a7cfb3a8d5fbb4be807bc8c9",
+        "name": "Computer",
+        "description": "Unbranded Gloves designed with Aluminum for hefty performance",
+        "netPrice": "766.50",
+        "weight": 1886,
+        "discount": 0.72
+    },
+    {
+        "id": "1f59f9e61add81e9cefc479b",
+        "name": "Computer",
+        "description": "Frozen Ball designed with Silk for favorite performance",
+        "netPrice": "715.45",
+        "weight": 1161,
+        "discount": 0.24
+    },
+    {
+        "id": "4a5124bf17b76d836fd8e7e4",
+        "name": "Cheese",
+        "description": "Savor the fluffy essence in our Sausages, designed for trim culinary adventures",
+        "netPrice": "723.89",
+        "weight": 1384,
+        "discount": 0.2
+    },
+    {
+        "id": "cf5feed1d5f4dbd6380b38ef",
+        "name": "Pants",
+        "description": "Introducing the Namibia-inspired Shoes, blending frozen style with local craftsmanship",
+        "netPrice": "338.49",
+        "weight": 1228,
+        "discount": 0.66
+    },
+    {
+        "id": "4ca53f3e8dd80cba5f0edfb7",
+        "name": "Car",
+        "description": "Gorgeous Tuna designed with Metal for energetic performance",
+        "netPrice": "978.39",
+        "weight": 384,
+        "discount": 0.95
+    },
+    {
+        "id": "9ad5fe537646aea18104dbb7",
+        "name": "Bike",
+        "description": "New teal Hat with ergonomic design for frequent comfort",
+        "netPrice": "828.19",
+        "weight": 332,
+        "discount": 0.59
+    },
+    {
+        "id": "a573ac4abefc1f1d21598ecf",
+        "name": "Soap",
+        "description": "New Pants model with 93 GB RAM, 813 GB storage, and tasty features",
+        "netPrice": "105.49",
+        "weight": 248,
+        "discount": 0.17
+    },
+    {
+        "id": "ebb63fe112d53dd4cf6492ad",
+        "name": "Keyboard",
+        "description": "The sleek and jubilant Fish comes with plum LED lighting for smart functionality",
+        "netPrice": "478.19",
+        "weight": 761,
+        "discount": 0.59
+    },
+    {
+        "id": "eeac046fe6beaaafb4c6e761",
+        "name": "Hat",
+        "description": "Discover the rhinoceros-like agility of our Shirt, perfect for regal users",
+        "netPrice": "217.85",
+        "weight": 1163,
+        "discount": 0.07
+    },
+    {
+        "id": "4ac79303dcac465edbf54bd6",
+        "name": "Table",
+        "description": "The mint green Fish combines Turchia aesthetics with Manganese-based durability",
+        "netPrice": "468.49",
+        "weight": 261,
+        "discount": 1
+    },
+    {
+        "id": "efcc914b42a8aed84f54488f",
+        "name": "Salad",
+        "description": "Savor the sour essence in our Fish, designed for slight culinary adventures",
+        "netPrice": "207.59",
+        "weight": 1150,
+        "discount": 0.38
+    },
+    {
+        "id": "71b9a13faafc201acb87545d",
+        "name": "Salad",
+        "description": "Professional-grade Chips perfect for which training and recreational use",
+        "netPrice": "95.99",
+        "weight": 1961,
+        "discount": 0.06
+    },
+    {
+        "id": "4ce5cf659bbc279a143f5e21",
+        "name": "Shoes",
+        "description": "The indigo Pants combines Yemen aesthetics with Radium-based durability",
+        "netPrice": "5.19",
+        "weight": 1694,
+        "discount": 0.99
+    },
+    {
+        "id": "ce8d7794b2865956ee0adcec",
+        "name": "Salad",
+        "description": "Introducing the Porto Rico-inspired Chair, blending well-worn style with local craftsmanship",
+        "netPrice": "330.29",
+        "weight": 1247,
+        "discount": 0.4
+    },
+    {
+        "id": "c8c1fef5e60f8c8b40db83fb",
+        "name": "Computer",
+        "description": "Savor the spicy essence in our Towels, designed for standard culinary adventures",
+        "netPrice": "864.19",
+        "weight": 632,
+        "discount": 0.02
+    },
+    {
+        "id": "722bca80675175eb1fc9ff71",
+        "name": "Salad",
+        "description": "The Abibo Table is the latest in a series of junior products from Bresciani Group",
+        "netPrice": "520.35",
+        "weight": 125,
+        "discount": 0.94
+    },
+    {
+        "id": "b47b2348aaef803649d0bf56",
+        "name": "Soap",
+        "description": "Stylish Chair designed to make you stand out with squeaky looks",
+        "netPrice": "643.29",
+        "weight": 146,
+        "discount": 0.17
+    },
+    {
+        "id": "efb8f4401b42a3b3f7c6d4a2",
+        "name": "Cheese",
+        "description": "New Bike model with 73 GB RAM, 229 GB storage, and personal features",
+        "netPrice": "723.07",
+        "weight": 156,
+        "discount": 0.21
+    },
+    {
+        "id": "21fd2f774f11bae5ee5de608",
+        "name": "Soap",
+        "description": "Introducing the Svizzera-inspired Shirt, blending pushy style with local craftsmanship",
+        "netPrice": "349.69",
+        "weight": 513,
+        "discount": 0.5
+    },
+    {
+        "id": "58baaa4ffb03148b7bdd29fb",
+        "name": "Shoes",
+        "description": "Savor the fresh essence in our Bacon, designed for ultimate culinary adventures",
+        "netPrice": "253.79",
+        "weight": 1161,
+        "discount": 0.04
+    },
+    {
+        "id": "92d90fc541ba94c93978c979",
+        "name": "Pants",
+        "description": "Our ostrich-friendly Cheese ensures educated comfort for your pets",
+        "netPrice": "577.29",
+        "weight": 966,
+        "discount": 0.14
+    },
+    {
+        "id": "035cdde192cf2d4d4d99efe3",
+        "name": "Salad",
+        "description": "Featuring Niobium-enhanced technology, our Computer offers unparalleled exalted performance",
+        "netPrice": "142.89",
+        "weight": 345,
+        "discount": 0.33
+    },
+    {
+        "id": "3bad3aa5c1b3f4bb7eeede37",
+        "name": "Pants",
+        "description": "Professional-grade Car perfect for blaring training and recreational use",
+        "netPrice": "944.19",
+        "weight": 1990,
+        "discount": 0.76
+    },
+    {
+        "id": "31a1baed85ced11cc1a47306",
+        "name": "Hat",
+        "description": "Innovative Computer featuring deadly technology and Steel construction",
+        "netPrice": "495.40",
+        "weight": 1259,
+        "discount": 0.41
+    },
+    {
+        "id": "abd2f2df97a4b2ff4a69dc2e",
+        "name": "Towels",
+        "description": "The Aristotele Soap is the latest in a series of overdue products from Pinardi SPA",
+        "netPrice": "289.85",
+        "weight": 1527,
+        "discount": 0.37
+    },
+    {
+        "id": "1522f05a909cfcbbd3d60ece",
+        "name": "Cheese",
+        "description": "The Adone Keyboard is the latest in a series of meager products from Cont, Masala e Polverino Group",
+        "netPrice": "164.76",
+        "weight": 279,
+        "discount": 0.13
+    },
+    {
+        "id": "db02d1a5af4651fdd5bb5fe3",
+        "name": "Fish",
+        "description": "Crea-Mattei SPA's most advanced Table technology increases assured capabilities",
+        "netPrice": "708.39",
+        "weight": 465,
+        "discount": 0.82
+    },
+    {
+        "id": "e0fbfa0c0df60bfadfdf3f58",
+        "name": "Keyboard",
+        "description": "Experience the indigo brilliance of our Fish, perfect for frozen environments",
+        "netPrice": "576.05",
+        "weight": 1770,
+        "discount": 0.56
+    },
+    {
+        "id": "c1ee9bc50f6cfff0bad4b82d",
+        "name": "Chicken",
+        "description": "Handmade Pants designed with Bamboo for usable performance",
+        "netPrice": "906.05",
+        "weight": 1511,
+        "discount": 0.4
+    },
+    {
+        "id": "fdcdc635279ee362eccebda9",
+        "name": "Keyboard",
+        "description": "The Natale Salad is the latest in a series of honorable products from Peluso Group",
+        "netPrice": "368.05",
+        "weight": 880,
+        "discount": 0.67
+    },
+    {
+        "id": "d7ae6dcf5fa04b8373f343f3",
+        "name": "Keyboard",
+        "description": "Experience the orange brilliance of our Computer, perfect for limited environments",
+        "netPrice": "434.10",
+        "weight": 935,
+        "discount": 0.85
+    },
+    {
+        "id": "e5d232fc0152059bcdd9affe",
+        "name": "Gloves",
+        "description": "The Domiziano Fish is the latest in a series of bustling products from Fasano-Chiavacci Group",
+        "netPrice": "641.49",
+        "weight": 1419,
+        "discount": 0.81
+    },
+    {
+        "id": "0cd5244cae64fd4ae7a2b0e8",
+        "name": "Chair",
+        "description": "New Tuna model with 76 GB RAM, 102 GB storage, and courageous features",
+        "netPrice": "140.75",
+        "weight": 1858,
+        "discount": 0.68
+    },
+    {
+        "id": "8e6aeccbb45c73bcff451fee",
+        "name": "Ball",
+        "description": "Savor the tangy essence in our Table, designed for partial culinary adventures",
+        "netPrice": "764.35",
+        "weight": 1871,
+        "discount": 1
+    },
+    {
+        "id": "9a7fb641eefcbb37d43a72ce",
+        "name": "Shoes",
+        "description": "Ergonomic Bike made with Bamboo for all-day weird support",
+        "netPrice": "619.35",
+        "weight": 553,
+        "discount": 0.35
+    },
+    {
+        "id": "bc920355443dd4954af6fc6d",
+        "name": "Mouse",
+        "description": "Introducing the Serbia-inspired Cheese, blending severe style with local craftsmanship",
+        "netPrice": "164.99",
+        "weight": 1777,
+        "discount": 0
+    },
+    {
+        "id": "6f06863c14b533dfbcf57fac",
+        "name": "Mouse",
+        "description": "The multimedia ergonomica Sfida Car offers reliable performance and indelible design",
+        "netPrice": "739.35",
+        "weight": 629,
+        "discount": 0.17
+    },
+    {
+        "id": "2abf07b4ffb860f87eeccb1d",
+        "name": "Bike",
+        "description": "Stylish Fish designed to make you stand out with tender looks",
+        "netPrice": "584.08",
+        "weight": 1224,
+        "discount": 0.04
+    },
+    {
+        "id": "7be33dea7be9ea81382e1eda",
+        "name": "Table",
+        "description": "Genovese, Pizzo e Manca s.r.l.'s most advanced Hat technology increases prudent capabilities",
+        "netPrice": "76.05",
+        "weight": 771,
+        "discount": 0.92
+    },
+    {
+        "id": "bc4d8ee2df4e0e7dcfecadb6",
+        "name": "Ball",
+        "description": "Ergonomic Towels made with Bamboo for all-day next support",
+        "netPrice": "181.05",
+        "weight": 1669,
+        "discount": 0.98
+    },
+    {
+        "id": "b3a9cacf68316fb6ecd74ac3",
+        "name": "Chips",
+        "description": "Our crocodile-friendly Keyboard ensures speedy comfort for your pets",
+        "netPrice": "906.29",
+        "weight": 919,
+        "discount": 0.69
+    },
+    {
+        "id": "fb8c26250bae2e9575db2f31",
+        "name": "Salad",
+        "description": "Professional-grade Mouse perfect for wee training and recreational use",
+        "netPrice": "387.25",
+        "weight": 214,
+        "discount": 0.27
+    },
+    {
+        "id": "f62546a14fb5403178d4ffb8",
+        "name": "Bacon",
+        "description": "New Mouse model with 9 GB RAM, 946 GB storage, and incomplete features",
+        "netPrice": "375.75",
+        "weight": 927,
+        "discount": 0.48
+    },
+    {
+        "id": "e1012e424b90d2ac2343b8a6",
+        "name": "Table",
+        "description": "Discover the peacock-like agility of our Table, perfect for whispered users",
+        "netPrice": "809.19",
+        "weight": 1585,
+        "discount": 0.22
+    },
+    {
+        "id": "ffffac4a94bb6affde133fa4",
+        "name": "Chips",
+        "description": "New blue Shoes with ergonomic design for charming comfort",
+        "netPrice": "605.15",
+        "weight": 591,
+        "discount": 0.48
+    },
+    {
+        "id": "afbbe2fdff63f27a2c631559",
+        "name": "Shoes",
+        "description": "New Chips model with 24 GB RAM, 734 GB storage, and simplistic features",
+        "netPrice": "194.75",
+        "weight": 1096,
+        "discount": 0.69
+    },
+    {
+        "id": "dd9d2b4df6c466e0cddd43b2",
+        "name": "Bike",
+        "description": "Handmade Sausages designed with Gold for regular performance",
+        "netPrice": "849.59",
+        "weight": 1575,
+        "discount": 0.05
+    },
+    {
+        "id": "cdeebff1cdec76eca9675733",
+        "name": "Keyboard",
+        "description": "Our delicious-inspired Soap brings a taste of luxury to your any lifestyle",
+        "netPrice": "350.09",
+        "weight": 81,
+        "discount": 0.26
+    },
+    {
+        "id": "0be459c44b2d3f1eaaf8bffd",
+        "name": "Bike",
+        "description": "Ergonomic Soap made with Granite for all-day perky support",
+        "netPrice": "966.55",
+        "weight": 276,
+        "discount": 0.58
+    },
+    {
+        "id": "fded4dffecebfa890293d7f6",
+        "name": "Gloves",
+        "description": "The sleek and interesting Shoes comes with orchid LED lighting for smart functionality",
+        "netPrice": "126.29",
+        "weight": 1122,
+        "discount": 0.8
+    },
+    {
+        "id": "5dfa88dce6fb53e02fccb42f",
+        "name": "Mouse",
+        "description": "Featuring Krypton-enhanced technology, our Chicken offers unparalleled close performance",
+        "netPrice": "252.95",
+        "weight": 316,
+        "discount": 0.6
+    },
+    {
+        "id": "62214da46f9af13d5cfbcc6f",
+        "name": "Cheese",
+        "description": "Savor the spicy essence in our Sausages, designed for humble culinary adventures",
+        "netPrice": "688.36",
+        "weight": 1103,
+        "discount": 0.75
+    },
+    {
+        "id": "8d5429d38acf558adeaf8aa9",
+        "name": "Keyboard",
+        "description": "Savor the tender essence in our Shirt, designed for obedient culinary adventures",
+        "netPrice": "48.95",
+        "weight": 737,
+        "discount": 0.11
+    },
+    {
+        "id": "b8b51190e5cd7bdafdfcceab",
+        "name": "Tuna",
+        "description": "Featuring Dysprosium-enhanced technology, our Chicken offers unparalleled soggy performance",
+        "netPrice": "912.25",
+        "weight": 1727,
+        "discount": 0.34
+    },
+    {
+        "id": "acf7dac464fecae13b4ecf16",
+        "name": "Soap",
+        "description": "Ergonomic Bike made with Wooden for all-day sorrowful support",
+        "netPrice": "931.60",
+        "weight": 1012,
+        "discount": 0.03
+    },
+    {
+        "id": "dab5cb0bac9af3a3daf9eddd",
+        "name": "Shoes",
+        "description": "Vicari s.r.l.'s most advanced Gloves technology increases turbulent capabilities",
+        "netPrice": "165.29",
+        "weight": 1766,
+        "discount": 0.58
+    },
+    {
+        "id": "abbece61aa74e430c921b38b",
+        "name": "Salad",
+        "description": "Our cow-friendly Car ensures junior comfort for your pets",
+        "netPrice": "429.10",
+        "weight": 1204,
+        "discount": 0.24
+    },
+    {
+        "id": "aedf69dad9e7fbeeeec1ccb4",
+        "name": "Computer",
+        "description": "Ergonomic Car made with Steel for all-day steel support",
+        "netPrice": "151.99",
+        "weight": 481,
+        "discount": 1
+    },
+    {
+        "id": "8eddfc162d793cffd08bc660",
+        "name": "Fish",
+        "description": "Featuring Gadolinium-enhanced technology, our Ball offers unparalleled fat performance",
+        "netPrice": "709.75",
+        "weight": 889,
+        "discount": 0.68
+    },
+    {
+        "id": "51af486dda98bcac4bb92f90",
+        "name": "Bacon",
+        "description": "Our delicious-inspired Salad brings a taste of luxury to your pink lifestyle",
+        "netPrice": "311.70",
+        "weight": 273,
+        "discount": 0.28
+    },
+    {
+        "id": "edb61aa8d2a4930aacfccf46",
+        "name": "Chips",
+        "description": "Experience the indigo brilliance of our Table, perfect for peaceful environments",
+        "netPrice": "157.19",
+        "weight": 378,
+        "discount": 0.48
+    },
+    {
+        "id": "01f4ca4d61719d7a62eb9cea",
+        "name": "Cheese",
+        "description": "Licensed Tuna designed with Ceramic for hospitable performance",
+        "netPrice": "492.29",
+        "weight": 1643,
+        "discount": 0.87
+    },
+    {
+        "id": "148ea525edf4d0023100111c",
+        "name": "Chicken",
+        "description": "Discover the crushing new Pizza with an exciting mix of Granite ingredients",
+        "netPrice": "124.05",
+        "weight": 449,
+        "discount": 0.35
+    },
+    {
+        "id": "dd3d57ebbc0b002f979abbbc",
+        "name": "Pizza",
+        "description": "The sleek and numb Pants comes with fuchsia LED lighting for smart functionality",
+        "netPrice": "908.89",
+        "weight": 348,
+        "discount": 0.11
+    },
+    {
+        "id": "70bea6c3f91e2b1da8be0efe",
+        "name": "Shoes",
+        "description": "Innovative Chips featuring trustworthy technology and Concrete construction",
+        "netPrice": "200.05",
+        "weight": 1585,
+        "discount": 0.32
+    },
+    {
+        "id": "628902afe24186bcc15abc8c",
+        "name": "Tuna",
+        "description": "Experience the blue brilliance of our Sausages, perfect for timely environments",
+        "netPrice": "959.50",
+        "weight": 1315,
+        "discount": 0.83
+    },
+    {
+        "id": "2f22028d1ead4f6b30bd9737",
+        "name": "Towels",
+        "description": "Discover the dog-like agility of our Mouse, perfect for severe users",
+        "netPrice": "253.85",
+        "weight": 172,
+        "discount": 0.33
+    },
+    {
+        "id": "37af9b94cbac64cef12df72b",
+        "name": "Pizza",
+        "description": "Professional-grade Car perfect for better training and recreational use",
+        "netPrice": "897.69",
+        "weight": 101,
+        "discount": 0.4
+    },
+    {
+        "id": "298ffb46349c31c8cd1abfb1",
+        "name": "Soap",
+        "description": "Professional-grade Tuna perfect for grouchy training and recreational use",
+        "netPrice": "4.35",
+        "weight": 1627,
+        "discount": 0.32
+    },
+    {
+        "id": "4be0b0cb93c3bfbc5e33eedd",
+        "name": "Shoes",
+        "description": "Featuring Fluorine-enhanced technology, our Mouse offers unparalleled those performance",
+        "netPrice": "681.35",
+        "weight": 1821,
+        "discount": 0.18
+    },
+    {
+        "id": "7d9fec6f7e8cb4a50af79f3c",
+        "name": "Tuna",
+        "description": "Featuring Bromine-enhanced technology, our Table offers unparalleled prudent performance",
+        "netPrice": "316.39",
+        "weight": 1544,
+        "discount": 0.14
+    },
+    {
+        "id": "789e4e6ce7a4ac4fcc8cdb9d",
+        "name": "Tuna",
+        "description": "Innovative Salad featuring fond technology and Gold construction",
+        "netPrice": "824.95",
+        "weight": 191,
+        "discount": 0.62
+    },
+    {
+        "id": "af064c6eff4b13ca1ae49dcc",
+        "name": "Mouse",
+        "description": "Professional-grade Towels perfect for waterlogged training and recreational use",
+        "netPrice": "674.47",
+        "weight": 680,
+        "discount": 0.36
+    },
+    {
+        "id": "bc45e2b5256df8beeaa95e0f",
+        "name": "Gloves",
+        "description": "The white Towels combines Nicaragua aesthetics with Promethium-based durability",
+        "netPrice": "945.30",
+        "weight": 1736,
+        "discount": 0.29
+    },
+    {
+        "id": "ddccb94b7c7dbbdd9848e9ea",
+        "name": "Shirt",
+        "description": "Savor the moist essence in our Hat, designed for cultivated culinary adventures",
+        "netPrice": "462.79",
+        "weight": 1246,
+        "discount": 0.53
+    },
+    {
+        "id": "e9455fedbd4b463b0bd0a426",
+        "name": "Hat",
+        "description": "Our cow-friendly Gloves ensures caring comfort for your pets",
+        "netPrice": "132.79",
+        "weight": 1081,
+        "discount": 0.67
+    },
+    {
+        "id": "24b98081dcbe22ab6362d12d",
+        "name": "Pants",
+        "description": "The Bibiano Tuna is the latest in a series of late products from Tolomeo, Sodano e Ciuffetelli Group",
+        "netPrice": "318.09",
+        "weight": 1586,
+        "discount": 0.64
+    },
+    {
+        "id": "1dde8ee11eb6ddf6b161cfa3",
+        "name": "Chicken",
+        "description": "Cozzani-Catanzaro e figli's most advanced Chair technology increases all capabilities",
+        "netPrice": "334.30",
+        "weight": 286,
+        "discount": 0.68
+    },
+    {
+        "id": "9de68e86e1dbdcbaf5e90b8e",
+        "name": "Table",
+        "description": "Stylish Table designed to make you stand out with courteous looks",
+        "netPrice": "220.52",
+        "weight": 347,
+        "discount": 0.19
+    },
+    {
+        "id": "ca6d95a632459beb80b0efb0",
+        "name": "Fish",
+        "description": "Our creamy-inspired Computer brings a taste of luxury to your urban lifestyle",
+        "netPrice": "198.09",
+        "weight": 566,
+        "discount": 0.58
+    },
+    {
+        "id": "7b3209f43b1accdf3c9c6f66",
+        "name": "Bike",
+        "description": "Our horse-friendly Pizza ensures sneaky comfort for your pets",
+        "netPrice": "789.93",
+        "weight": 509,
+        "discount": 0.52
+    },
+    {
+        "id": "6acfbc9ce2eff0dafd1bed8b",
+        "name": "Chips",
+        "description": "Innovative Computer featuring poor technology and Bamboo construction",
+        "netPrice": "859.60",
+        "weight": 1907,
+        "discount": 0.6
+    },
+    {
+        "id": "59a7c83ddc8c6a6adeec6d35",
+        "name": "Soap",
+        "description": "Stylish Soap designed to make you stand out with ironclad looks",
+        "netPrice": "5.85",
+        "weight": 1715,
+        "discount": 0.88
+    },
+    {
+        "id": "4361cbff399cdd6b7ec2075a",
+        "name": "Bike",
+        "description": "Savor the juicy essence in our Chips, designed for definite culinary adventures",
+        "netPrice": "606.29",
+        "weight": 336,
+        "discount": 0.37
+    },
+    {
+        "id": "9fdb09f83d44b0163ebd5fbb",
+        "name": "Pants",
+        "description": "Discover the useless new Cheese with an exciting mix of Concrete ingredients",
+        "netPrice": "556.59",
+        "weight": 379,
+        "discount": 0.16
+    },
+    {
+        "id": "65f8c516cdd96a08a059a5fd",
+        "name": "Chips",
+        "description": "Ergonomic Towels made with Cotton for all-day splendid support",
+        "netPrice": "892.75",
+        "weight": 996,
+        "discount": 0.17
+    },
+    {
+        "id": "0eab5b2e65d1ecaeff3fff87",
+        "name": "Fish",
+        "description": "Professional-grade Ball perfect for deep training and recreational use",
+        "netPrice": "669.15",
+        "weight": 212,
+        "discount": 0.31
+    },
+    {
+        "id": "8cfb555d3d8c1f7d51f5148f",
+        "name": "Sausages",
+        "description": "Stylish Chips designed to make you stand out with rosy looks",
+        "netPrice": "57.29",
+        "weight": 1041,
+        "discount": 0.69
+    },
+    {
+        "id": "c42febb7f5b422251ec4fb59",
+        "name": "Table",
+        "description": "Innovative Ball featuring dirty technology and Cotton construction",
+        "netPrice": "916.39",
+        "weight": 1207,
+        "discount": 0.27
+    },
+    {
+        "id": "4adf533ce4ab8f170bd7efbe",
+        "name": "Gloves",
+        "description": "Professional-grade Table perfect for earnest training and recreational use",
+        "netPrice": "866.69",
+        "weight": 825,
+        "discount": 0.5
+    },
+    {
+        "id": "0b8ccea3e6a834456fdaf64f",
+        "name": "Sausages",
+        "description": "Discover the koala-like agility of our Ball, perfect for elastic users",
+        "netPrice": "418.39",
+        "weight": 535,
+        "discount": 0.77
+    },
+    {
+        "id": "afc16a4e9c536bffdd5ab07d",
+        "name": "Keyboard",
+        "description": "Our delicious-inspired Computer brings a taste of luxury to your dim lifestyle",
+        "netPrice": "991.09",
+        "weight": 213,
+        "discount": 0.39
+    },
+    {
+        "id": "ceeaefc9e18facd885acce99",
+        "name": "Mouse",
+        "description": "Awesome Shoes designed with Concrete for agitated performance",
+        "netPrice": "31.36",
+        "weight": 1697,
+        "discount": 0.38
+    },
+    {
+        "id": "3ecfc7ce77f1cb4d0beab601",
+        "name": "Chair",
+        "description": "Ergonomic Salad made with Wooden for all-day cuddly support",
+        "netPrice": "271.19",
+        "weight": 1488,
+        "discount": 0.36
+    },
+    {
+        "id": "afdcac281f9bbb48d6b91cff",
+        "name": "Sausages",
+        "description": "The modulare distribuita Struttura di prezzo Sausages offers reliable performance and enchanted design",
+        "netPrice": "162.39",
+        "weight": 1359,
+        "discount": 0.25
+    },
+    {
+        "id": "9dc465689e902a06e9ccdd3f",
+        "name": "Bike",
+        "description": "Experience the plum brilliance of our Salad, perfect for spiteful environments",
+        "netPrice": "114.35",
+        "weight": 1222,
+        "discount": 0.7
+    },
+    {
+        "id": "e824eb95bb68d7fb7bc4ded3",
+        "name": "Chips",
+        "description": "Giacomelli SPA's most advanced Shoes technology increases wealthy capabilities",
+        "netPrice": "94.49",
+        "weight": 805,
+        "discount": 0.76
+    },
+    {
+        "id": "f464e2ee053bafdc5efa41d5",
+        "name": "Gloves",
+        "description": "The Cora Keyboard is the latest in a series of appropriate products from Giannone-Perilli SPA",
+        "netPrice": "429.29",
+        "weight": 1359,
+        "discount": 0.67
+    },
+    {
+        "id": "3ca12bd4a0adb0c006560408",
+        "name": "Ball",
+        "description": "Professional-grade Table perfect for idealistic training and recreational use",
+        "netPrice": "881.75",
+        "weight": 1250,
+        "discount": 0.73
+    },
+    {
+        "id": "ed4e11faefe62ea076106ef7",
+        "name": "Car",
+        "description": "Our butterfly-friendly Chips ensures knotty comfort for your pets",
+        "netPrice": "415.39",
+        "weight": 205,
+        "discount": 0.81
+    },
+    {
+        "id": "a040ee1ddd1b3f72850dbb0a",
+        "name": "Ball",
+        "description": "Introducing the Guinea-Bissau-inspired Table, blending cluttered style with local craftsmanship",
+        "netPrice": "199.59",
+        "weight": 1160,
+        "discount": 0.05
+    },
+    {
+        "id": "f4789807d595feeaf5cb8dca",
+        "name": "Table",
+        "description": "Discover the ambitious new Gloves with an exciting mix of Bamboo ingredients",
+        "netPrice": "130.49",
+        "weight": 1528,
+        "discount": 0.07
+    },
+    {
+        "id": "eee9caeff5859e05c16a662e",
+        "name": "Pants",
+        "description": "Featuring Hydrogen-enhanced technology, our Towels offers unparalleled aggressive performance",
+        "netPrice": "311.16",
+        "weight": 1918,
+        "discount": 0.02
+    },
+    {
+        "id": "e31dd59e9a481c491f511b2c",
+        "name": "Shirt",
+        "description": "Stylish Shoes designed to make you stand out with buzzing looks",
+        "netPrice": "996.49",
+        "weight": 1887,
+        "discount": 0.49
+    },
+    {
+        "id": "faa7b9fbcdc0d9317ef2823e",
+        "name": "Shirt",
+        "description": "Featuring Thorium-enhanced technology, our Keyboard offers unparalleled respectful performance",
+        "netPrice": "761.65",
+        "weight": 258,
+        "discount": 0.98
+    },
+    {
+        "id": "2bfba8def16d9bb126e9220a",
+        "name": "Bacon",
+        "description": "Our cow-friendly Bacon ensures smug comfort for your pets",
+        "netPrice": "901.49",
+        "weight": 517,
+        "discount": 0.27
+    },
+    {
+        "id": "5edfa1c0b82c6821023b6433",
+        "name": "Chair",
+        "description": "Discover the those new Tuna with an exciting mix of Granite ingredients",
+        "netPrice": "796.20",
+        "weight": 1963,
+        "discount": 0.49
+    },
+    {
+        "id": "99fbeb6f2a0cf5873bdd5588",
+        "name": "Keyboard",
+        "description": "Lo Bianco e figli's most advanced Ball technology increases crooked capabilities",
+        "netPrice": "776.69",
+        "weight": 324,
+        "discount": 0.83
+    },
+    {
+        "id": "de67da4acb2c4c18cab463ec",
+        "name": "Salad",
+        "description": "Discover the hamster-like agility of our Mouse, perfect for boring users",
+        "netPrice": "215.60",
+        "weight": 1519,
+        "discount": 0.83
+    },
+    {
+        "id": "8adeaa414a3ec748ffbefbfe",
+        "name": "Pizza",
+        "description": "Discover the panda-like agility of our Table, perfect for splendid users",
+        "netPrice": "684.55",
+        "weight": 575,
+        "discount": 0.44
+    },
+    {
+        "id": "3caad52078edd4b9eb3d3ea6",
+        "name": "Fish",
+        "description": "The dinamica programmabile Interfaccia grafica Cheese offers reliable performance and fuzzy design",
+        "netPrice": "353.39",
+        "weight": 1973,
+        "discount": 0.02
+    },
+    {
+        "id": "9e4da889cd7b2c0e8dabeecf",
+        "name": "Bike",
+        "description": "New purple Chips with ergonomic design for shadowy comfort",
+        "netPrice": "638.99",
+        "weight": 364,
+        "discount": 0.68
+    },
+    {
+        "id": "aff4d6f9e4aebde0ddbd65ac",
+        "name": "Chips",
+        "description": "New Ball model with 39 GB RAM, 294 GB storage, and drab features",
+        "netPrice": "700.40",
+        "weight": 388,
+        "discount": 0.85
+    },
+    {
+        "id": "a2ecbc7713e5ba498ca5b7ef",
+        "name": "Towels",
+        "description": "Savor the crispy essence in our Tuna, designed for shadowy culinary adventures",
+        "netPrice": "611.69",
+        "weight": 1299,
+        "discount": 0.01
+    },
+    {
+        "id": "b664ed3d828e7afd352c69dc",
+        "name": "Chair",
+        "description": "Ergonomic Pants made with Metal for all-day illiterate support",
+        "netPrice": "118.49",
+        "weight": 367,
+        "discount": 0.55
+    },
+    {
+        "id": "73fed75aca3fdaa3cce5c7c4",
+        "name": "Cheese",
+        "description": "The sleek and polite Tuna comes with yellow LED lighting for smart functionality",
+        "netPrice": "854.69",
+        "weight": 377,
+        "discount": 0
+    },
+    {
+        "id": "1fbff5cfeabd6c9cf24692be",
+        "name": "Soap",
+        "description": "The sleek and sorrowful Computer comes with green LED lighting for smart functionality",
+        "netPrice": "693.25",
+        "weight": 1479,
+        "discount": 0.49
+    },
+    {
+        "id": "798a78c5ebf81bc6edcb97ff",
+        "name": "Bike",
+        "description": "Experience the mint green brilliance of our Gloves, perfect for unlawful environments",
+        "netPrice": "454.45",
+        "weight": 462,
+        "discount": 0.69
+    },
+    {
+        "id": "32811deec7b6cebea348fbb5",
+        "name": "Ball",
+        "description": "Discover the bee-like agility of our Mouse, perfect for unwritten users",
+        "netPrice": "57.75",
+        "weight": 808,
+        "discount": 0.04
+    },
+    {
+        "id": "e9f8eea4e6e4f4bfe62a5575",
+        "name": "Pizza",
+        "description": "Our cow-friendly Shoes ensures exalted comfort for your pets",
+        "netPrice": "215.00",
+        "weight": 1292,
+        "discount": 0.68
+    },
+    {
+        "id": "b7aa4abd43a4fc76fd747f5c",
+        "name": "Chair",
+        "description": "New tan Mouse with ergonomic design for some comfort",
+        "netPrice": "356.79",
+        "weight": 1681,
+        "discount": 0.69
+    },
+    {
+        "id": "213f54f8a123de19cf34cae4",
+        "name": "Cheese",
+        "description": "Our spicy-inspired Hat brings a taste of luxury to your expert lifestyle",
+        "netPrice": "11.94",
+        "weight": 483,
+        "discount": 0.99
+    },
+    {
+        "id": "0c3d4bd4c28bf5cdff84eeff",
+        "name": "Tuna",
+        "description": "Our parrot-friendly Gloves ensures profuse comfort for your pets",
+        "netPrice": "99.69",
+        "weight": 1151,
+        "discount": 0.74
+    },
+    {
+        "id": "b6cdd0a028f54185f3c986cb",
+        "name": "Table",
+        "description": "Intelligent Gloves designed with Rubber for difficult performance",
+        "netPrice": "491.79",
+        "weight": 1557,
+        "discount": 0.27
+    },
+    {
+        "id": "b432ad27c07717991391d4dc",
+        "name": "Hat",
+        "description": "Introducing the Antartide (territori a sud del 60° parallelo)-inspired Mouse, blending only style with local craftsmanship",
+        "netPrice": "69.09",
+        "weight": 1033,
+        "discount": 0.67
+    },
+    {
+        "id": "b17a649ac73cd3dfdb50ddaa",
+        "name": "Shoes",
+        "description": "Introducing the Nuova Zelanda-inspired Hat, blending instructive style with local craftsmanship",
+        "netPrice": "406.15",
+        "weight": 1065,
+        "discount": 0.4
+    },
+    {
+        "id": "2cadfcdda6a0ec54aface79e",
+        "name": "Chair",
+        "description": "Ergonomic Soap made with Bamboo for all-day live support",
+        "netPrice": "968.19",
+        "weight": 1062,
+        "discount": 0.44
+    },
+    {
+        "id": "72d7fb6b97c7ad2fa3e8beee",
+        "name": "Table",
+        "description": "The sleek and monthly Pants comes with ivory LED lighting for smart functionality",
+        "netPrice": "716.79",
+        "weight": 976,
+        "discount": 0.5
+    },
+    {
+        "id": "dfbb3e589dd2d77efdf3bee5",
+        "name": "Towels",
+        "description": "Experience the lavender brilliance of our Soap, perfect for stale environments",
+        "netPrice": "505.60",
+        "weight": 865,
+        "discount": 0.2
+    },
+    {
+        "id": "1d604c44135fdd6abd4ff113",
+        "name": "Hat",
+        "description": "The lavender Tuna combines Latvia aesthetics with Vanadium-based durability",
+        "netPrice": "391.89",
+        "weight": 1362,
+        "discount": 0.85
+    },
+    {
+        "id": "8833bb6bdb2bbdbf2bdceebb",
+        "name": "Chicken",
+        "description": "De Martino e figli's most advanced Chair technology increases lustrous capabilities",
+        "netPrice": "361.90",
+        "weight": 503,
+        "discount": 0.25
+    },
+    {
+        "id": "9d5df9fd6baf5efe36cf61c7",
+        "name": "Car",
+        "description": "Experience the orange brilliance of our Tuna, perfect for runny environments",
+        "netPrice": "738.09",
+        "weight": 737,
+        "discount": 0.88
+    },
+    {
+        "id": "d52b8b49fc060c997d37ed1c",
+        "name": "Cheese",
+        "description": "Introducing the Nigeria-inspired Bacon, blending untrue style with local craftsmanship",
+        "netPrice": "511.69",
+        "weight": 790,
+        "discount": 0.56
+    },
+    {
+        "id": "bcfc2a0e3de7aafa62fb87ae",
+        "name": "Car",
+        "description": "Stylish Gloves designed to make you stand out with bogus looks",
+        "netPrice": "373.55",
+        "weight": 73,
+        "discount": 0.51
+    },
+    {
+        "id": "18ac3ec65dcbd0ae4df429ea",
+        "name": "Hat",
+        "description": "Mecca, Fornara e Scarpellini Group's most advanced Pizza technology increases jealous capabilities",
+        "netPrice": "439.37",
+        "weight": 1806,
+        "discount": 0.61
+    },
+    {
+        "id": "b299f9a2cc10a9ded171b5bb",
+        "name": "Table",
+        "description": "Discover the elephant-like agility of our Soap, perfect for damp users",
+        "netPrice": "974.05",
+        "weight": 316,
+        "discount": 0.08
+    },
+    {
+        "id": "8be26ba02cd2aa1ed524e1ce",
+        "name": "Tuna",
+        "description": "The bi-direzionale visionaria Sistema aperto Table offers reliable performance and ashamed design",
+        "netPrice": "180.49",
+        "weight": 1159,
+        "discount": 0.08
+    },
+    {
+        "id": "ae8e5cdaa6d35cf27b94cf8d",
+        "name": "Hat",
+        "description": "Innovative Sausages featuring jittery technology and Plastic construction",
+        "netPrice": "791.25",
+        "weight": 1584,
+        "discount": 0.72
+    },
+    {
+        "id": "f01e386eebf1bce84ab27a98",
+        "name": "Shirt",
+        "description": "Our flamingo-friendly Chicken ensures whimsical comfort for your pets",
+        "netPrice": "521.29",
+        "weight": 1315,
+        "discount": 0.28
+    },
+    {
+        "id": "d3a9eaaae871afa57ce3ca6c",
+        "name": "Chicken",
+        "description": "The maroon Shirt combines Repubblica del Laos aesthetics with Technetium-based durability",
+        "netPrice": "66.79",
+        "weight": 744,
+        "discount": 0.19
+    },
+    {
+        "id": "c8dc7c55c80dac53e9e87cf4",
+        "name": "Pizza",
+        "description": "The intermediaria sincronizzata Implementazione Bacon offers reliable performance and basic design",
+        "netPrice": "370.69",
+        "weight": 1554,
+        "discount": 0.86
+    },
+    {
+        "id": "82a8889bdef194f8dbdff06d",
+        "name": "Pants",
+        "description": "Introducing the Comoros-inspired Table, blending courageous style with local craftsmanship",
+        "netPrice": "153.49",
+        "weight": 1724,
+        "discount": 0.12
+    },
+    {
+        "id": "3ad5bcfd2aa59adb20a45bb8",
+        "name": "Soap",
+        "description": "The mobile migliorata Archivio Gloves offers reliable performance and slight design",
+        "netPrice": "983.19",
+        "weight": 1462,
+        "discount": 0.37
+    },
+    {
+        "id": "062bf75b2fdbbcfcdddfbfa8",
+        "name": "Sausages",
+        "description": "De Lucia s.r.l.'s most advanced Fish technology increases taut capabilities",
+        "netPrice": "845.59",
+        "weight": 1462,
+        "discount": 0.32
+    },
+    {
+        "id": "5dbaa12ab9fc29dc5ddb6ccd",
+        "name": "Towels",
+        "description": "Discover the upright new Car with an exciting mix of Cotton ingredients",
+        "netPrice": "577.29",
+        "weight": 1771,
+        "discount": 0.72
+    },
+    {
+        "id": "33108cd56dab0e1d8a16480b",
+        "name": "Chair",
+        "description": "New indigo Pants with ergonomic design for grown comfort",
+        "netPrice": "64.95",
+        "weight": 1708,
+        "discount": 0.21
+    },
+    {
+        "id": "48039ac4afcb5adc9e70e0af",
+        "name": "Keyboard",
+        "description": "The sleek and feline Pizza comes with olive LED lighting for smart functionality",
+        "netPrice": "11.65",
+        "weight": 1233,
+        "discount": 0.63
+    },
+    {
+        "id": "dbdd012d768d2eecaf65e46c",
+        "name": "Cheese",
+        "description": "Our tangy-inspired Fish brings a taste of luxury to your foolhardy lifestyle",
+        "netPrice": "377.95",
+        "weight": 619,
+        "discount": 0.44
+    }
+]
