@@ -14,5 +14,3 @@ app.use(bodyParser.json());
 app.use('/api', apiRouter);
 
 export default app;
-
-

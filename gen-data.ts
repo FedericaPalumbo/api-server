@@ -6,7 +6,7 @@ function generateRandomProduct(){
         id: faker.database.mongodbObjectId(),
         name: faker.commerce.product(),
         description: faker.commerce.productDescription(),  //faker.commerce.+//controlla nel file cosa aggiungere per ogni sezione
-        netPrice: faker.commerce.price(),  //faker.commerce.price(): di default ritorna una stringa. Se voglio un un numero: parseFloat(faker.commerce.price())  //Se voglio un simbolo: nella parentesi di .price() si aggiunge il simbolo (esempio: ...price(€))
+        netPrice: parseFloat(faker.commerce.price()),  //faker.commerce.price(): di default ritorna una stringa. Se voglio un un numero: parseFloat(faker.commerce.price())  //Se voglio un simbolo: nella parentesi di .price() si aggiunge il simbolo (esempio: ...price(€))
         weight: faker.number.int({min:50, max:2000 }),
         discount: faker.number.float({min:0, max:1, fractionDigits: 2})
     }

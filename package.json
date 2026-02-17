@@ -10,7 +10,7 @@
     "dev": "nodemon",
     "start": "tsx src/index.ts",
     "build": "tsc",
-    "gen-data":"tsx gen-data.ts"
+    "gen-data": "tsx gen-data.ts"
   },
   "dependencies": {
     "body-parser": "^2.2.2",
