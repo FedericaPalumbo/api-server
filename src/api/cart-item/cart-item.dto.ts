@@ -1,8 +1,8 @@
 export interface CreateCartItemDto {
-  quantity: number;
-  productId: string;
+    quantity: number;
+    productId: string;
 }
 
 export interface UpdateCartItemDto {
-  quantity: number;
+    quantity: number;
 }
