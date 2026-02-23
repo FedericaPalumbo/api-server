@@ -1,21 +1,21 @@
 import { CartItem } from './cart-item.entity';
-import productSrv from '../product/product.service';
+import { CartItemDocument, CartItemModel } from './cart-item.model';
 
-const cart: CartItem[] = [];
 export class CartItemService {
   async find(): Promise<CartItem[]> {
-    return this.populateCartItem(cart);
+    const cart = await CartItemModel.find().populate('product');
+    return cart;
   }
 
-  private async _getById(id: string): Promise<CartItem | null> {
-    const item = cart.find(element => element.id === id);
+  private async _getById(id: string): Promise<CartItemDocument | null> {
+    const item = await CartItemModel.findById(id);
     return item ?? null;
   }
-  
+
   async getById(id: string): Promise<CartItem | null> {
     const item = await this._getById(id);
-    
-    return !!item ? this.populateCartItem(item) : null;
+
+    return !!item ? item.populate('product') : null;
   }
 
   async addOrUpdate(item: Omit<CartItem, 'id'>): Promise<CartItem> {
@@ -27,64 +27,36 @@ export class CartItemService {
       return res!;
     }
   }
-  
+
   async add(item: Omit<CartItem, 'id'>): Promise<CartItem> {
-    const id: string = cart.length.toString();
-    const newItem = {
-      id,
-      ...item
-    };
-    cart.push(newItem);
-    return this.populateCartItem(newItem);
+    const newItem = await CartItemModel.create(item);
+    return newItem.populate('product');
   }
-  
+
   async update(id: string, data: Partial<Omit<CartItem, 'id'>>): Promise<CartItem | null> {
     const item = await this._getById(id);
     if (!item) {
       return null;
     }
-    
     Object.assign(item!, data);
-    
+    const updated = await item.save();
 
-    return this.populateCartItem(item!);
+    return updated.populate('product');
   }
-  
+
   async remove(id: string): Promise<CartItem | null> {
     const item = await this.getById(id);
     if (!item) {
       return null;
     }
-    const index = cart.indexOf(item);
-    
-    cart.splice(index, 1);
-    
+    await CartItemModel.deleteOne({_id: id});
+
     return item;
   }
 
   async getByProduct(productId: string): Promise<CartItem | null> {
-    const exists = cart.find(item => item.product === productId);
-    return !!exists? this.populateCartItem(exists) : null;
-  }
-
-  async populateCartItem(item: CartItem): Promise<CartItem>;
-  async populateCartItem(item: CartItem[]): Promise<CartItem[]>;
-  async populateCartItem(item: CartItem | CartItem[]): Promise<CartItem | CartItem[]> {
-    if (Array.isArray(item)) {
-      const promises = item.map(i => this.populateCartItem(i));
-      return Promise.all(promises);
-    }
-
-    if (typeof item.product === 'object') {
-      return item;
-    }
-    const id = item.product;
-    const product = await productSrv.getById(id);
-
-    return {
-      ...item,
-      product: product!
-    }
+    const exists = await CartItemModel.findOne({ product: productId }).populate('product');
+    return exists;
   }
 }
 

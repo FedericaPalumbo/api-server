@@ -2,7 +2,21 @@
 
 import { createServer } from 'node:http';
 import app from './app';
+import mongoose from 'mongoose';
+
 const server = createServer(app);
 
-server.listen(3000);
+mongoose.set('debug',true);
+mongoose.connect('mongodb://localhost:27017/its-cart')
+.then(()=>{
+    server.listen(3000,()=>{
+    console.log(`server listening on port 3000`)  //"fammi il log così che sono sicuro che il mio server sia partito"
+});
+})
+.catch(err=>{
+    console.error(err);
+}
+)
+
+
 
